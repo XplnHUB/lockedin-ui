@@ -1,0 +1,105 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <a href="/" class="logo">
+                <pre
+                    class="footer-logo-ascii">
+  ██╗      ██████╗  ██████╗  ██╗  ██╗  ███████╗ ██████╗  ██╗ ███╗   ██╗
+  ██║     ██╔═══██╗ ██╔════╝ ██║ ██╔╝  ██╔════╝ ██╔══██╗ ██║ ████╗  ██║
+  ██║     ██║   ██║ ██║      █████╔╝   █████╗   ██║  ██║ ██║ ██╔██╗ ██║
+  ██║     ██║   ██║ ██║      ██╔═██╗   ██╔══╝   ██║  ██║ ██║ ██║╚██╗██║
+  ███████╗╚██████╔╝ ╚██████╗ ██║  ██╗  ███████╗ ██████╔╝ ██║ ██║ ╚████║
+  ╚══════╝ ╚═════╝   ╚═════╝ ╚═╝  ╚═╝  ╚══════╝ ╚═════╝  ╚═╝ ╚═╝  ╚═══╝</pre>
+            </a>
+            <p>Master your terminal. Master your productivity.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="https://github.com/XplnHUB/lockedin" target="_blank"
+                >GitHub</a
+            >
+            <a href="https://www.npmjs.com/package/lockedin" target="_blank"
+                >NPM</a
+            >
+            <a
+                href="https://github.com/XplnHUB/lockedin/blob/main/LICENSE"
+                target="_blank">License</a
+            >
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; {currentYear} LockedIn. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<style>
+    .footer {
+        padding: 50px 0;
+        border-top: 1px solid var(--border-gray);
+        background-color: #000;
+    }
+
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .logo {
+        text-decoration: none;
+        color: var(--text-white);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 1rem;
+    }
+
+    .footer-logo-ascii {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 5px;
+        line-height: 1.1;
+        margin: 0;
+        color: var(--primary-red);
+        background: transparent;
+        pointer-events: none;
+    }
+
+    .footer-brand p {
+        font-size: 0.875rem;
+        margin-bottom: 2rem;
+    }
+
+    .footer-links {
+        display: flex;
+        gap: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .footer-links a {
+        color: var(--text-gray);
+        text-decoration: none;
+        font-size: 0.875rem;
+        transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+        color: var(--primary-red);
+    }
+
+    .footer-bottom {
+        border-top: 1px solid #111;
+        width: 100%;
+        padding-top: 2rem;
+    }
+
+    .footer-bottom p {
+        font-size: 0.75rem;
+        color: #555;
+    }
+</style>

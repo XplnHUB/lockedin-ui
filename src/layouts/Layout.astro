@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>LockedIn | Terminal Productivity</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--bg-black: #000000;
+		--primary-red: #E50914;
+		--text-white: #FFFFFF;
+		--text-gray: #A0A0A0;
+		--border-gray: #333333;
+	}
+
+	html,
+	body {
+		margin: 0;
+		padding: 0;
+		width: 100%;
+		min-height: 100%;
+		background-color: var(--bg-black);
+		color: var(--text-white);
+		font-family: 'Inter', sans-serif;
+		-webkit-font-smoothing: antialiased;
+		scroll-behavior: smooth;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		font-weight: 800;
+		margin: 0;
+		text-transform: uppercase;
+		letter-spacing: -0.02em;
+	}
+
+	p {
+		color: var(--text-gray);
+		line-height: 1.6;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 2rem;
+	}
+
+	code, pre {
+		font-family: 'JetBrains Mono', monospace;
+	}
+
+	.btn {
+		display: inline-block;
+		padding: 0.75rem 1.5rem;
+		background-color: var(--primary-red);
+		color: white;
+		text-decoration: none;
+		font-weight: 600;
+		border-radius: 4px;
+		transition: transform 0.2s ease, background-color 0.2s ease;
+		border: none;
+		cursor: pointer;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		font-size: 0.875rem;
+	}
+
+	.btn:hover {
+		transform: translateY(-2px);
+		background-color: #ff0f1f;
+	}
+
+	.btn-secondary {
+		background-color: transparent;
+		border: 1px solid var(--border-gray);
+	}
+
+	.btn-secondary:hover {
+		background-color: var(--border-gray);
+		border-color: var(--border-gray);
+	}
+</style>
